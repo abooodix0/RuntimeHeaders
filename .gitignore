@@ -1,0 +1,18 @@
+.DS_Store
+.swiftpm/xcode/xcuserdata/
+*.xcuserstate
+.build
+
+# Local Xcode settings and build outputs
+xcuserdata/
+DerivedData/
+/build/
+
+# Local environment and signing credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.p12
+*.pfx
+*.mobileprovision
