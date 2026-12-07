@@ -28,8 +28,6 @@ If you looking for macOS version, take a look at [RuntimeViewer](https://github.
 - New actions and menus
 - Improved project structure
 - Modern Looking UI
-- Clean Code
-- Focused on iOS/iPadOS
 - iOS 17+
 - And much more 
 
