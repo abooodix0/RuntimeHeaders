@@ -10,6 +10,8 @@ import {
 import { Separator } from "@/components/ui/separator"
 import "./App.css"
 
+const repositoryUrl = "https://github.com/abooodix0/RuntimeHeaders"
+
 const screenshots = [
   {
     title: "Home",
@@ -48,7 +50,7 @@ function App() {
     <main className="dark min-h-svh bg-background text-foreground">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-6 md:px-8 lg:py-8">
         <nav className="flex items-center justify-between">
-          <a className="flex items-center gap-3" href="/" aria-label="Runtime Headers">
+          <a className="flex items-center gap-3" href={import.meta.env.BASE_URL} aria-label="Runtime Headers">
             <img
               className="size-10 rounded-md ring-1 ring-border"
               src="https://github.com/user-attachments/assets/c32404fb-12ab-4335-b764-4b391e24374e"
@@ -60,7 +62,7 @@ function App() {
             <Button
               variant="ghost"
               size="sm"
-              render={<a href="https://github.com/AbodiDawoud/RuntimeHeaders" />}
+              render={<a href={repositoryUrl} />}
             >
               GitHub
             </Button>
@@ -94,7 +96,7 @@ function App() {
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Button render={<a href="https://github.com/AbodiDawoud/RuntimeHeaders" />}>
+              <Button render={<a href={repositoryUrl} />}>
                 GitHub Repository
               </Button>
               <Button variant="outline" render={<a href="#screenshots" />}>
